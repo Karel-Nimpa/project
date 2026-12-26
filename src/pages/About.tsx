@@ -169,6 +169,7 @@ export default function About() {
                   <ul className="space-y-2 text-sm text-gray-700">
                     <li>• Esri Technical Certification</li>
                     <li>• Drone pilot within a model aircraft association (B2 - B3)</li>
+                     <li>• Deep Learning for Earth Observation </li>
                   </ul>
                 </div>
               </div>
